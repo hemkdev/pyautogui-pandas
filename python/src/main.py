@@ -15,7 +15,7 @@ pyautogui.press("enter")
 time.sleep(2)
 
 # Abrir o sistema
-pyautogui.write("http://localhost:8080/hemk/projeto-pessoal-hemk/php/login.php")
+pyautogui.write("http://localhost:8080/hemk/pyautogui-pandas/php/login.php")
 pyautogui.press("enter")
 time.sleep(2)
 
@@ -38,7 +38,7 @@ time.sleep(2)
 # Importar a base de dados (tabela)
 import pandas
 
-tabela = pandas.read_csv(r"C:\xampp\htdocs\hemk\projeto-pessoal-hemk\python\src\usuarios.csv")
+tabela = pandas.read_csv(r"C:\xampp\htdocs\hemk\pyautogui-pandas\python\src\usuarios.csv")
 
 print(tabela)
 
